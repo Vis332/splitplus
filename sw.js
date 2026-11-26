@@ -1,4 +1,4 @@
-const V='sp-mwxjecsf';
+const V='sp-mwxjk9vd';
 const SHELL=['./','index.html','app.js','app.css','manifest.webmanifest','icons/icon-192.png','fonts/archivo-latin-wdth-normal.woff2','fonts/archivo-latin-ext-wdth-normal.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!=='sp-scan').map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
